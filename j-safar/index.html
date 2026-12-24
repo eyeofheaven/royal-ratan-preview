@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Royal Ratan aur Sachamoti | Factory se rasoi tak</title>
+<meta name="description" content="Indore ki factory se aapki rasoi tak. Royal Ratan aur Sachamoti ka sabudana, poha, mordhan aur coconut powder.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600&family=Khand:wght@600;700&display=swap">
+<style>
+:root{--road:#2c2a33;--green:#07633a;--yellow:#ffc814;--red:#c8102e;--soil:#33261e;--ink:#1c1a22;--clay:#4a2016;--head:60px;--bw:max(1700px,100vw);--bg:url(fields-1700.webp)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 20px)}
+body{margin:0;font:400 1.0625rem/1.55 Hind,system-ui,sans-serif;color:var(--ink);background:var(--clay)}
+img,video,svg{display:block}img,video{max-width:100%;height:auto}
+h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}
+h1,h2,h3,h4{font-family:Khand,system-ui,sans-serif;font-weight:700;line-height:.95;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.hero :focus-visible,.kitchen :focus-visible,.home :focus-visible,.end :focus-visible,.soil :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.8rem 1rem;z-index:99}.skip:focus{left:8px}
+.top{position:fixed;inset:0 0 auto;height:var(--head);z-index:30;background:#fff;display:flex;align-items:center;gap:1.4rem;padding:0 clamp(1rem,3vw,2.75rem)}
+.logos{display:flex;align-items:center;gap:.9rem;margin-right:auto}.logos img:first-child{height:32px;width:auto}.logos img:last-child{height:42px;width:auto}
+.top nav{display:none}.top nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:.55rem 1.35rem .4rem;background:var(--red);color:#fff;text-decoration:none;font:700 1.35rem/1.1 Khand,system-ui,sans-serif;border-radius:6px}
+.btn:hover{background:#a40a23}.top .btn{min-height:44px;font-size:1.2rem;padding:.4rem 1rem .25rem}
+
+.land{position:relative;background:var(--bg) 50% 0/var(--bw) auto}
+.land::before{content:"";position:absolute;inset:0;background:linear-gradient(#20124a00 calc(var(--k,84%) - 40%),#1a1040c8 var(--k,84%));pointer-events:none}
+.road{position:absolute;inset:0 auto auto 0;width:100%;z-index:2;pointer-events:none;overflow:visible}
+.road path{fill:none;stroke-linecap:butt;stroke-linejoin:round}
+.r1{stroke:#8a6843;stroke-width:158}.r2{stroke:var(--road);stroke-width:132}.r3{stroke:#fff;stroke-width:118}.r4{stroke:var(--road);stroke-width:111}.r5{stroke:#fff;stroke-width:13;stroke-dasharray:0 38;stroke-linecap:round!important}
+.truck{position:absolute;left:-40px;top:-95px;width:80px;height:190px;z-index:4;pointer-events:none;transition:opacity .3s;will-change:transform;opacity:0}
+.truck svg{overflow:visible}.beam{opacity:0}
+
+/* hero and kitchen: a full photo that is also a plot of land */
+.pin{position:relative;height:100vh;height:100svh;overflow:hidden}
+.plot{position:absolute;inset:0;overflow:hidden;background:#222}
+.js:not(.calm) .hero{height:235vh}.js:not(.calm) .kitchen{height:230vh}
+.js:not(.calm) .pin{position:sticky;top:0}
+.js:not(.calm) .plot{overflow:visible;box-shadow:0 0 0 20px #8a6843,34px 44px 0 18px #1c142059;will-change:transform}
+.ground{position:absolute;inset:0;background:var(--bg) 50% var(--by,0)/var(--bw) auto;transform-origin:50% 50%}
+.kitchen .ground::after{content:"";position:absolute;inset:0;background:#1a1040c8}
+.plot>picture img,.plot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .plot>img{object-position:38% 60%}
+.say{position:absolute;z-index:3;color:#fff}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(100deg,#0d0b14e6 0,#0d0b14a8 38%,#0d0b1400 66%),linear-gradient(#0d0b1470,#0d0b1400 30%)}
+h1{font-size:clamp(4.1rem,19vw,6rem);line-height:.82;letter-spacing:-.012em}h1 span{display:block}
+.say p{font-size:1.0625rem;line-height:1.45;margin:.9rem 0 1.1rem;max-width:27rem}
+.packs{position:absolute;z-index:1;display:flex;align-items:flex-end}
+.packs img{height:100%;width:auto;filter:drop-shadow(10px 16px 14px #0009)}
+.hero .say{left:1.15rem;right:1.15rem;top:calc(var(--head) + 1.4rem)}
+.packs{height:min(43svh,67vw);left:0;right:0;justify-content:center;bottom:4.5svh}
+.packs img+img{height:86%;margin-left:-3%}
+@media (max-width:859px){.hero .shade{background:linear-gradient(#0d0b14ea,#0d0b14c4 46%,#0d0b1430 70%,#0d0b1460)}}
+@media (max-width:859px) and (max-height:700px){h1{font-size:clamp(3.5rem,16.5vw,5rem)}.say p{margin:.6rem 0 .8rem;font-size:1rem}.packs{height:min(36svh,67vw);bottom:2svh}.hero .say{top:calc(var(--head) + .8rem)}}
+
+/* stops */
+.stop{position:relative;z-index:3;margin:11rem 0 0;padding:0 14px 0 74px}
+.stop[data-side=l]{padding:0 74px 0 14px}
+.js.calm .stop:first-of-type,html:not(.js) .stop:first-of-type{margin-top:4rem}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:.75rem;margin-bottom:-1px}
+.sign{background:var(--green);color:#fff;border-radius:12px 12px 0 0;padding:.85rem 1.15rem .55rem;font-size:clamp(2.1rem,9.5vw,2.7rem);line-height:.92;box-shadow:inset 0 0 0 4px var(--green),inset 0 0 0 6px #fff;padding:1.05rem 1.35rem .75rem}
+.sign span{display:block}.sign span:first-child{line-height:1.12}.sign span+span{font-size:.62em;font-weight:600;letter-spacing:.01em}
+.mile{flex:none;width:70px;text-align:center;background:linear-gradient(var(--yellow) 0 38%,#fff 38%);border-radius:36px 36px 0 0;padding:.85rem .2rem .45rem;line-height:1;box-shadow:7px 0 0 -1px #1c142040}
+.mile b{display:block;font:700 1.15rem/1 Khand,sans-serif}.mile span{display:block;font:700 2.1rem/1 Khand,sans-serif;margin-top:.55rem}.mile i{font-style:normal;font-size:.82rem;font-weight:500}
+.panel{background:#fff;padding:1.4rem 1.15rem 1.7rem;box-shadow:12px 14px 0 #1c142047}
+.panel h3{font-size:clamp(2rem,3.6vw,3.3rem)}
+.fact img{width:calc(100% + 2.3rem);max-width:none;margin:-1.4rem -1.15rem 1.3rem}
+.fact p{margin-top:.9rem;max-width:36rem}
+.soil{background:repeating-linear-gradient(96deg,#33261e 0 9px,#3a2c23 9px 18px);color:#fff}
+.grains{display:grid;gap:1.8rem}.grains li{display:grid;grid-template-columns:112px 1fr;gap:1rem;align-items:center}.grains h3{font-size:1.75rem}.grains p{line-height:1.4;margin-top:.3rem}
+.brand{font-size:2rem;margin-bottom:.9rem}.items+.brand{margin-top:2.4rem;padding-top:1.6rem;border-top:4px solid var(--ink)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.7rem 1rem}
+.pic{height:clamp(150px,17vw,250px);display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.pic img{height:100%;width:auto;max-width:100%;object-fit:contain}.pic .grain{height:auto;width:min(100%,150px);margin:auto}
+.pic small{font-size:.85rem;font-weight:600;text-align:center;line-height:1.25}
+.items h4{font-size:1.45rem;margin:.65rem 0 .4rem}
+.sizes{display:flex;flex-wrap:wrap;gap:.3rem .35rem}.sizes a{display:flex;align-items:center;min-height:44px;padding:.1rem .7rem 0;background:#e6eee7;color:#064d2d;border-radius:6px;font-weight:600;text-decoration:none}.sizes a:hover{background:var(--green);color:#fff}
+.yellow{background:var(--yellow)}
+.yellow dl{margin:0 0 1.5rem;display:grid;gap:1.1rem}.yellow dt{font:700 clamp(2.5rem,5.4vw,4.6rem)/.9 Khand,sans-serif}.yellow dd{margin:.15rem 0 0;max-width:26rem}
+.yellow .btn{background:var(--ink)}.yellow .btn:hover{background:#000}
+.kitchen{position:relative;margin-top:11rem;z-index:1}
+.kitchen .say{left:1.15rem;right:1.15rem;bottom:8svh}.kitchen .shade{position:absolute;inset:0;background:linear-gradient(#0d0b1400 35%,#0d0b14d9 82%)}
+.kitchen h2{font-size:clamp(4rem,12.5vw,11rem);line-height:.82}
+html:not(.js) .kitchen .pin,.calm .kitchen .pin{height:80vh}
+
+.home{background:var(--clay);color:#fff;padding:clamp(3.5rem,7vw,6.5rem) clamp(1.15rem,6vw,6.5rem)}
+.home>h2{font-size:clamp(2.9rem,6.4vw,5.8rem)}
+.tip{font-size:1.2rem;margin-top:1rem}.plates{display:flex;flex-wrap:wrap;justify-content:center;gap:2.2rem 1.1rem;margin-top:2.2rem}.plates li{width:calc(50% - .55rem)}
+.plates a{display:block;text-align:center;text-decoration:none}
+.plate{display:block;position:relative;width:min(100%,250px);margin:auto;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#b9bec4 0 63%,#eef1f3 64% 66%,#a5abb2 67% 69%,#d7dbdf 70%);box-shadow:0 16px 26px #0007}
+.plate img{position:absolute;inset:8%;width:84%;height:84%;border-radius:50%;object-fit:cover}
+.plate .cut{object-fit:contain;border-radius:0;inset:9%;width:82%;height:82%}.plate .p1{object-position:50% 42%}.plate .p2{object-position:50% 60%}.plate .p3{object-position:80% 48%}.plate .p5{object-position:60% 40%}
+.plate .pk{inset:auto -3% -4% auto;width:33%;height:auto;border-radius:0;filter:drop-shadow(0 6px 8px #0009);transition:transform .35s}
+.plates b{display:block;font:700 clamp(1.8rem,2.7vw,2.5rem)/1 Khand,sans-serif;margin-top:1.1rem}.plates span span{display:block}
+.plates a:hover .pk{transform:translateY(-8%) scale(1.08)}.plates a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.ai{margin-top:2rem;font-size:1rem}
+.vids{display:grid;grid-auto-flow:column;grid-auto-columns:min(70vw,340px);gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;margin:2rem calc(-1*clamp(1.15rem,6vw,6.5rem)) 0;padding:0 clamp(1.15rem,6vw,6.5rem) 1rem}
+.vids li{scroll-snap-align:center}.vids video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}.vids h3{font-size:1.8rem;margin-top:.8rem}
+.home .second{margin-top:clamp(4rem,8vw,7rem)}
+.end{background:var(--road);color:#fff;padding:clamp(3.5rem,7vw,6rem) clamp(1.15rem,6vw,6.5rem) 3rem;position:relative}
+.end::before{content:"";position:absolute;left:0;right:0;top:16px;height:14px;background:radial-gradient(circle,#fff 6.5px,#fff0 7px) 0 0/38px 14px}
+.end h2{font-size:clamp(2.9rem,6.4vw,5.8rem)}.end .num{display:inline-block;font:700 clamp(3.6rem,12vw,10rem)/.9 Khand,sans-serif;text-decoration-thickness:.05em;text-underline-offset:.08em;margin:.6rem 0 2rem}
+address{font-style:normal;display:grid;gap:1.2rem}address b{display:block;font-weight:600}
+
+@media (min-width:860px){
+:root{--head:72px}
+.top nav{display:flex;gap:1.7rem}.logos img:first-child{height:39px}.logos img:last-child{height:52px}
+h1{font-size:clamp(5rem,10.4vw,13rem)}
+.hero .say{left:clamp(1.5rem,5vw,5.5rem);right:auto;top:auto;bottom:9svh}
+.say p{font-size:clamp(1.1rem,1.45vw,1.6rem);margin:1.2rem 0 1.6rem;max-width:min(38rem,38vw)}.say .btn{font-size:1.6rem;padding:.8rem 1.8rem .6rem}
+.packs{left:auto;right:4vw;height:min(66svh,35vw);bottom:6svh}
+.stop{margin-top:14rem;width:64%;padding:0 0 0 0;margin-left:30%}.stop[data-side=l]{margin-left:6%;padding:0}
+.stop:first-of-type{margin-top:9rem}
+.sign{font-size:clamp(3.2rem,5.4vw,5.6rem);padding:1.5rem 2rem 1rem}.mile{width:104px;border-radius:54px 54px 0 0;padding:1.3rem .3rem .6rem}.mile b{font-size:1.7rem}.mile span{font-size:3.1rem;margin-top:.8rem}.mile i{font-size:1rem}
+.panel{padding:2.5rem}.fact{display:grid;grid-template-columns:1.15fr 1fr;padding:0}.fact img{width:100%;height:100%;margin:0;object-fit:cover}.fact div{padding:2.2rem}
+.grains{grid-template-columns:repeat(3,1fr);gap:2rem}.grains li{display:block}.grains img{width:100%;margin-bottom:1.2rem}.grains h3{font-size:2.1rem}
+.items{grid-template-columns:repeat(4,minmax(0,1fr));gap:2.2rem 1.5rem}
+.yellow dl{grid-template-columns:1fr 1fr;gap:1.8rem 2.5rem}.yellow dl div:last-child{grid-column:1/-1}.yellow dd{max-width:34rem}
+.kitchen{margin-top:12rem}.kitchen .say{left:clamp(1.5rem,5vw,5.5rem)}
+.plates{gap:3.2rem 2rem}.plates li{width:calc(25% - 1.5rem)}
+.vids{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;gap:2rem;overflow:visible}
+address{grid-template-columns:repeat(4,auto);justify-content:start;gap:2rem 3.5rem}
+}
+@media (max-width:859px){:root{--bw:820px;--bg:url(fields-900.webp)}.r1{stroke-width:58}.r2{stroke-width:48}.r3{stroke-width:42}.r4{stroke-width:39}.r5{stroke-width:7;stroke-dasharray:0 20}
+.js:not(.calm) .plot{box-shadow:0 0 0 14px #8a6843,14px 20px 0 12px #1c142059}.js:not(.calm) .hero{height:215vh}.js:not(.calm) .kitchen{height:210vh}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.truck{display:none}}
+html:not(.js) .road,html:not(.js) .truck{display:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#rasoi">Seedha rasoi par jaiye</a>
+<header class="top"><a class="logos" href="#shuru" aria-label="Royal Ratan aur Sachamoti, shuruaat"><img src="../assets/logo-royal-ratan-480.webp" width="480" height="167" alt="Royal Ratan"><img src="../assets/logo-sachamoti-320.webp" width="320" height="241" alt="Sachamoti"></a>
+<nav aria-label="Main"><a href="#factory">Factory</a><a href="#pack">Packs</a><a href="#dukaan">Bulk</a><a href="#rasoi">Rasoi</a></nav>
+<a class="btn" href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20aapke%20products%20ke%20baare%20mein%20jaanna%20hai.">WhatsApp</a></header>
+<main>
+<div class="land">
+<svg class="road" aria-hidden="true" preserveAspectRatio="none"><path class="r1" d=""/><path class="r2" d=""/><path class="r3" d=""/><path class="r4" d=""/><path class="r5" d=""/></svg>
+<div class="truck"><svg viewBox="0 0 80 190" width="80" height="190" aria-hidden="true"><g class="beam"><path d="M12 4 L-34 -150 L42 -150 L34 4z" fill="url(#bm)"/><path d="M46 4 L38 -150 L114 -150 L68 4z" fill="url(#bm)"/></g><defs><linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff3bd" stop-opacity=".75"/><stop offset="1" stop-color="#fff3bd" stop-opacity="0"/></linearGradient></defs><rect x="12" y="12" width="70" height="180" rx="8" fill="#17121c" opacity=".35"/><path fill="#2a2630" d="M1 30h6v12H1zM73 30h6v12h-6z"/><rect x="6" y="2" width="68" height="50" rx="10" fill="#d3152e"/><path fill="#a70f22" d="M12 34h56v14H12z"/><path fill="#bfe4ee" d="M13 14q27-10 54 0l-4 14H17z"/><path fill="#fff" opacity=".6" d="M20 15l10-3-5 15h-7z"/><rect x="9" y="1" width="12" height="6" rx="3" fill="#fff3bd"/><rect x="59" y="1" width="12" height="6" rx="3" fill="#fff3bd"/><rect x="3" y="56" width="74" height="130" rx="4" fill="#ffc814"/><rect x="10" y="63" width="60" height="116" fill="#f2b400"/><g fill="#d3152e"><path d="M10 63h60v14H10zM10 165h60v14H10z"/></g><g fill="#fff"><circle cx="17" cy="70" r="3"/><circle cx="29" cy="70" r="3"/><circle cx="40" cy="70" r="3"/><circle cx="51" cy="70" r="3"/><circle cx="63" cy="70" r="3"/><circle cx="17" cy="172" r="3"/><circle cx="29" cy="172" r="3"/><circle cx="40" cy="172" r="3"/><circle cx="51" cy="172" r="3"/><circle cx="63" cy="172" r="3"/></g><path stroke="#d99f00" stroke-width="3" d="M10 98h60M10 121h60M10 144h60"/></svg></div>
+<section class="hero" id="shuru"><div class="pin"><div class="ground" aria-hidden="true"></div>
+<div class="plot"><img src="../assets/factory/silos.webp" width="1280" height="984" fetchpriority="high" alt="Indore ki factory ke andar bade steel silos"><div class="shade"></div>
+<div class="packs"><img src="../assets/rr_sabudana_1kg-800.webp" width="800" height="1069" alt="Royal Ratan Sabudana, 1 kg pack"><img src="../assets/sm_poha_500g-800.webp" width="800" height="1071" alt="Sachamoti Poha, 500 g pack"></div>
+<div class="say"><h1><span>Factory se</span> <span>rasoi tak.</span></h1><p>Royal Ratan aur Sachamoti ka sabudana, poha, mordhan aur coconut powder. Indore se aapke ghar.</p><a class="btn" href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20aapke%20products%20ke%20baare%20mein%20jaanna%20hai.">WhatsApp par mangwaiye</a></div></div></div></section>
+
+<section class="stop" data-side="l" id="factory"><header class="head"><h2 class="sign"><span lang="hi">फैक्टरी</span> <span>Factory</span></h2><p class="mile"><b lang="hi">रसोई</b><span>4</span><i lang="hi">पड़ाव</i></p></header><div class="panel fact"><img src="../assets/photo-directors.webp" width="1280" height="853" loading="lazy" alt="Company ki teen directors factory mein, haath mein packs"><div><h3>Nemawar Road, Indore</h3><p>50,000 sq ft ki facility, aur ek parivar ka kaam.</p><p>Shuruaat late Smt. Chandrakanta Sabu ne ki. Unke bete Shri Rajkumar Sabu ne marketing aur distribution khada kiya.</p><p>Royal Ratan Industries ko Jyotibala Sabu, Himja Maheshwari aur Monica Jhawar ne shuru kiya. Teeno company ki directors hain.</p></div></div></section>
+
+<section class="stop" data-side="r" id="daana"><header class="head"><h2 class="sign"><span lang="hi">दाना</span> <span>Daana</span></h2><p class="mile"><b lang="hi">रसोई</b><span>3</span><i lang="hi">पड़ाव</i></p></header><div class="panel soil"><ul class="grains"><li><img src="../assets/grain-regular.webp" width="600" height="600" loading="lazy" alt="Sabudana ke safed daane"><div><h3>Sabudana</h3><p>Safed, medium daana. Khichdi, vada aur kheer ke liye.</p></div></li><li><img src="../assets/grain-motidana.webp" width="600" height="600" loading="lazy" alt="Motidana ke chhote safed daane"><div><h3>Motidana</h3><p>Safed, chhota daana. Kheerdana bhi kehte hain.</p></div></li><li><img src="../assets/grain-clear.webp" width="600" height="600" loading="lazy" alt="Glass aur Ceylon sabudana ke clear daane"><div><h3>Glass aur Ceylon</h3><p>Clear daana, do size mein. Frying ke liye.</p></div></li></ul></div></section>
+
+<section class="stop" data-side="l" id="pack"><header class="head"><h2 class="sign"><span lang="hi">पैक</span> <span>Packs</span></h2><p class="mile"><b lang="hi">रसोई</b><span>2</span><i lang="hi">पड़ाव</i></p></header><div class="panel"><h3 class="brand">Royal Ratan</h3><ul class="items"><li><div class="pic"><img src="../assets/rr_sabudana_1kg-360.webp" width="360" height="481" loading="lazy" alt="Royal Ratan Sabudana pack"></div><h4>Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%201%20kg%20chahiye." aria-label="Royal Ratan Sabudana 1 kg, WhatsApp par poochhiye">1 kg</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20500%20g%20chahiye." aria-label="Royal Ratan Sabudana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20200%20g%20chahiye." aria-label="Royal Ratan Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img src="../assets/rr_mordhan_500g-360.webp" width="360" height="481" loading="lazy" alt="Royal Ratan Mordhan pack"></div><h4>Mordhan</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Mordhan%20500%20g%20chahiye." aria-label="Royal Ratan Mordhan 500 g, WhatsApp par poochhiye">500 g</a></li></ul></li><li><div class="pic"><img class="grain" src="../assets/grain-clear.webp" width="600" height="600" loading="lazy" alt="Glass Sabudana ke daane"><small>Pack photo coming soon</small></div><h4>Glass Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Glass%20Sabudana%20500%20g%20chahiye." aria-label="Royal Ratan Glass Sabudana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Glass%20Sabudana%20200%20g%20chahiye." aria-label="Royal Ratan Glass Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img class="grain" src="../assets/grain-clear.webp" width="600" height="600" loading="lazy" alt="Ceylon Sabudana ke daane"><small>Pack photo coming soon</small></div><h4>Ceylon Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Ceylon%20Sabudana%20500%20g%20chahiye." aria-label="Royal Ratan Ceylon Sabudana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Ceylon%20Sabudana%20200%20g%20chahiye." aria-label="Royal Ratan Ceylon Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li></ul><h3 class="brand">Sachamoti</h3><ul class="items"><li><div class="pic"><img src="../assets/sm_sabudana_500g-360.webp" width="360" height="481" loading="lazy" alt="Sachamoti Sabudana pack"></div><h4>Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Sabudana%201%20kg%20chahiye." aria-label="Sachamoti Sabudana 1 kg, WhatsApp par poochhiye">1 kg</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Sabudana%20500%20g%20chahiye." aria-label="Sachamoti Sabudana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Sabudana%20200%20g%20chahiye." aria-label="Sachamoti Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img src="../assets/sm_poha_500g-360.webp" width="360" height="481" loading="lazy" alt="Sachamoti Poha pack"></div><h4>Poha</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Poha%201%20kg%20chahiye." aria-label="Sachamoti Poha 1 kg, WhatsApp par poochhiye">1 kg</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Poha%20500%20g%20chahiye." aria-label="Sachamoti Poha 500 g, WhatsApp par poochhiye">500 g</a></li></ul></li><li><div class="pic"><img src="../assets/sm_mordhan_500g-360.webp" width="360" height="481" loading="lazy" alt="Sachamoti Mordhan pack"></div><h4>Mordhan</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Mordhan%20500%20g%20chahiye." aria-label="Sachamoti Mordhan 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Mordhan%20200%20g%20chahiye." aria-label="Sachamoti Mordhan 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img src="../assets/sm_coconut_powder_1kg-360.webp" width="360" height="481" loading="lazy" alt="Sachamoti Coconut Powder pack"></div><h4>Coconut Powder</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Coconut%20Powder%201%20kg%20chahiye." aria-label="Sachamoti Coconut Powder 1 kg, WhatsApp par poochhiye">1 kg</a></li></ul></li><li><div class="pic"><img class="grain" src="../assets/grain-motidana.webp" width="600" height="600" loading="lazy" alt="Motidana ke daane"><small>Pack photo coming soon</small></div><h4>Motidana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Motidana%20500%20g%20chahiye." aria-label="Sachamoti Motidana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Motidana%20200%20g%20chahiye." aria-label="Sachamoti Motidana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img class="grain" src="../assets/grain-clear.webp" width="600" height="600" loading="lazy" alt="Glass Sabudana ke daane"><small>Pack photo coming soon</small></div><h4>Glass Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Glass%20Sabudana%20200%20g%20chahiye." aria-label="Sachamoti Glass Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li><li><div class="pic"><img class="grain" src="../assets/grain-clear.webp" width="600" height="600" loading="lazy" alt="Ceylon Sabudana ke daane"><small>Pack photo coming soon</small></div><h4>Ceylon Sabudana</h4><ul class="sizes"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Ceylon%20Sabudana%20500%20g%20chahiye." aria-label="Sachamoti Ceylon Sabudana 500 g, WhatsApp par poochhiye">500 g</a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Ceylon%20Sabudana%20200%20g%20chahiye." aria-label="Sachamoti Ceylon Sabudana 200 g, WhatsApp par poochhiye">200 g</a></li></ul></li></ul></div></section>
+
+<section class="stop" data-side="r" id="dukaan"><header class="head"><h2 class="sign"><span lang="hi">दुकान</span> <span>Dukaan</span></h2><p class="mile"><b lang="hi">रसोई</b><span>1</span><i lang="hi">पड़ाव</i></p></header><div class="panel yellow"><dl><div><dt>25 kg</dt><dd>Master pack, dukaan aur distributor ke liye.</dd></div><div><dt>15 kg</dt><dd>Coconut powder ka master pack.</dd></div><div><dt>3 kaagaz</dt><dd>Distributor ke liye: FSSAI licence, GST registration aur firm ke documents.</dd></div></dl><a class="btn" href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20bulk%20order%20ke%20baare%20mein%20baat%20karni%20hai.">Bulk ke liye WhatsApp</a></div></section>
+
+<section class="kitchen" id="rasoi"><div class="pin"><div class="ground" aria-hidden="true"></div><div class="plot"><picture><source media="(max-width:859px)" srcset="../assets/photo-kheer.webp"><img src="../assets/recipes/rose-pudding.webp" width="1500" height="994" loading="lazy" alt="Sabudana ki meethi dish, saath mein sabudana ke daane"></picture><div class="shade"></div><div class="say"><h2>Rasoi aa gayi.</h2></div></div></div></section>
+</div>
+
+<section class="home" id="dish"><h2>Aaj kya banana hai?</h2><p class="tip">Dish chuniye. Uska sahi pack WhatsApp par poochh lijiye.</p>
+<ul class="plates"><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20chahiye."><span class="plate"><img class="cut" src="../assets/dish-khichdi-480.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/rr_sabudana_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Khichdi</b><span>Royal Ratan Sabudana</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20chahiye."><span class="plate"><img class="p1" src="../assets/photo-dahi-vada.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/rr_sabudana_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Vada</b><span>Royal Ratan Sabudana</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20chahiye."><span class="plate"><img class="p2" src="../assets/photo-kheer.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/rr_sabudana_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Kheer</b><span>Royal Ratan Sabudana</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Royal%20Ratan%20Sabudana%20chahiye."><span class="plate"><img class="p3" src="../assets/photo-falooda.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/rr_sabudana_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Falooda</b><span>Royal Ratan Sabudana</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Poha%20chahiye."><span class="plate"><img class="cut" src="../assets/dish-poha-480.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/sm_poha_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Poha</b><span>Sachamoti Poha</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Mordhan%20chahiye."><span class="plate"><img class="p4" src="../assets/recipes/mordhan-pulav.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/sm_mordhan_500g-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Fruit pulav</b><span>Sachamoti Mordhan</span></a></li><li><a href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20Sachamoti%20Coconut%20Powder%20chahiye."><span class="plate"><img class="p5" src="../assets/recipes/kalakand.webp" loading="lazy" width="480" height="480" alt=""><img class="pk" src="../assets/sm_coconut_powder_1kg-360.webp" loading="lazy" width="360" height="481" alt=""></span><b>Kalakand</b><span>Sachamoti Coconut Powder</span></a></li></ul>
+<p class="ai">Khichdi aur poha ki dish images AI se bani hain. Serving suggestion.</p>
+<h2 class="second">Dekhiye, phir banaiye.</h2>
+<ul class="vids" tabindex="0" aria-label="Recipe videos"><li><video controls preload="none" playsinline muted poster="../assets/photo-falooda.webp" aria-label="Strawberry falooda recipe video"><source src="../assets/video/falooda.mp4" type="video/mp4"></video><h3>Strawberry falooda</h3></li><li><video controls preload="none" playsinline muted poster="../assets/photo-dahi-vada.webp" aria-label="Sabudana dahi vada recipe video"><source src="../assets/video/dahi-vada.mp4" type="video/mp4"></video><h3>Sabudana dahi vada</h3></li><li><video controls preload="none" playsinline muted poster="../assets/photo-kheer.webp" aria-label="Samak sabudana kheer recipe video"><source src="../assets/video/kheer.mp4" type="video/mp4"></video><h3>Samak sabudana kheer</h3></li></ul></section>
+</main>
+<footer class="end" id="contact"><h2>Ab aapki baari.</h2><a class="num" href="https://wa.me/917999837643?text=Namaste%2C%20mujhe%20aapke%20products%20ke%20baare%20mein%20jaanna%20hai.">79998 37643</a>
+<address><p><b>Phone</b><a href="tel:+917314249846">0731 424 9846</a></p><p><b>Email</b><a href="mailto:royalratanindustries@gmail.com">royalratanindustries@gmail.com</a></p><p><b>Office</b>112-113, Shekhar Central,<br>Palasia Square, Indore 452001</p><p><b>Factory</b>400/1/2, Badiyakima,<br>Indore 452016</p></address></footer>
+<script src="journey.js" defer></script>
+</body></html>
