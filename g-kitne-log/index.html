@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kitne log? Royal Ratan aur Sachamoti, Indore</title>
+<meta name="description" content="Dish chuniye, log bataiye. Kitna sabudana, poha, mordhan ya coconut powder lagega, kaunse packs, aur WhatsApp order taiyaar.">
+<meta name="theme-color" content="#E0EC58">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Modak&family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* Colour rule: nimbu floor, jamun ink, steel. Food, packs and guests bring every other colour.
+   Shape rule: controls are round, photos have a 22px corner. */
+:root{
+  --nimbu:#E0EC58; --mat:#CBDC3A; --ink:#2B0F35; --ink2:#5A4263; --paper:#FCFEF4; --line:#2B0F35;
+  --gut:16px; --big:Modak,Mukta,sans-serif; --txt:Mukta,"Noto Sans Devanagari",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.9,.25,1); --spring:cubic-bezier(.25,1.45,.45,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--txt);overflow-x:clip}
+img,svg,video{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul,figure,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+[hidden]{display:none!important}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+.vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px;border-radius:12px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:99px;z-index:5}
+.skip:focus{top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:6px 28px;border:0;border-radius:99px;background:var(--ink);color:#fff;font-weight:800;font-size:19px;line-height:1.2;text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible{border-radius:99px}
+@media(hover:hover){.btn:hover{transform:translateY(-2px)}}
+
+/* header */
+.top{display:flex;align-items:center;gap:10px;height:52px;padding:0 var(--gut);background:#fff}
+.top .rr{width:96px;height:auto}
+.top .sm{width:49px;height:auto}
+.top nav{margin-left:auto;display:flex}
+.top nav a{display:flex;align-items:center;min-height:48px;padding:0 9px;font-weight:600;font-size:16px;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+.top nav a:last-child{margin-right:-9px}
+.wide{display:none!important}
+
+/* the tool */
+.floor{background:var(--nimbu);padding:6px var(--gut) 4px;display:grid;grid-template-columns:minmax(0,1fr);align-items:center}
+.ask{display:flex;align-items:center;justify-content:space-between}
+h1{font:400 50px/.86 var(--big);padding-top:.16em}
+.num{position:relative;flex:none;display:inline-grid;cursor:text;font:400 var(--n,130px)/.86 var(--big);height:100px;align-content:center;border-bottom:5px dotted var(--ink)}
+.num span,.num input{grid-area:1/1;padding:.19em .06em 0;white-space:pre}
+.num span{visibility:hidden;min-width:.62em}
+.num input{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;text-align:center;line-height:inherit;border-radius:14px}
+.num input:focus{outline:none}
+.num:focus-within{outline:4px solid var(--ink);outline-offset:4px;border-radius:14px}
+.num[data-len="3"]{--n:108px}.num[data-len="4"]{--n:86px}
+.num.pop span,.num.pop input{animation:pop .3s var(--spring)}
+@keyframes pop{0%{transform:scale(var(--from,.9))}100%{transform:none}}
+
+.count{display:grid;grid-template-columns:56px minmax(0,1fr) 56px;gap:12px;align-items:center;margin-top:7px}
+.step{width:56px;height:56px;border:0;border-radius:50%;background:var(--ink);position:relative;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:transform .12s}
+.step:active{transform:scale(.9)}
+.step:focus-visible{border-radius:50%}
+.step::before,.step.plus::after{content:"";position:absolute;left:50%;top:50%;width:24px;height:6px;margin:-3px 0 0 -12px;border-radius:3px;background:var(--nimbu)}
+.step.plus::after{transform:rotate(90deg)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:56px;margin:0;background:none;cursor:grab;touch-action:pan-y}
+input[type=range]:active{cursor:grabbing}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ink) var(--p,20%),#A9BA2A var(--p,20%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--ink) var(--p,20%),#A9BA2A var(--p,20%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:50px;height:50px;margin-top:-21px;border:4px solid var(--ink);border-radius:50%;background:radial-gradient(circle,#dfe6e8 0 42%,#aebac0 43% 49%,#fff 50% 100%)}
+input[type=range]::-moz-range-thumb{width:42px;height:42px;border:4px solid var(--ink);border-radius:50%;background:radial-gradient(circle,#dfe6e8 0 42%,#aebac0 43% 49%,#fff 50% 100%)}
+input[type=range]:focus-visible{border-radius:99px;outline-offset:0}
+
+.dishes{border:0;margin:3px calc(var(--gut)*-1) 0;padding:0;min-width:0}
+.dishes div{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:7px 12px 0;scroll-padding:0 40px}
+.dishes div::-webkit-scrollbar{display:none}
+.dishes label{flex:0 0 78px;text-align:center;font-weight:600;font-size:15px;line-height:1.2;cursor:pointer;position:relative}
+.dishes input{position:absolute;opacity:0;width:60px;height:60px;left:9px;top:0;margin:0;cursor:pointer}
+.dishes i{display:block;width:60px;height:60px;margin:0 auto 7px;border-radius:50%;overflow:hidden;background:#fff;position:relative;box-shadow:0 0 0 2px var(--nimbu),0 0 0 3px #97a72300;transition:transform .2s var(--ease)}
+.dishes i img{position:absolute;max-width:none}
+.dishes input:checked+i{box-shadow:0 0 0 2px var(--nimbu),0 0 0 6px var(--ink)}
+.dishes input:checked~b{font-weight:800}
+.dishes b{font-weight:600}
+.dishes legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.dishes input:focus-visible+i{outline:4px solid var(--ink);outline-offset:9px}
+@media(hover:hover){.dishes label:hover i{transform:scale(1.06)}}
+
+.stage{position:relative;width:min(100%,284px);aspect-ratio:1;margin:2px auto 0}
+.stage svg{width:100%;height:100%;overflow:visible}
+.guest,.pot,.mat{transition:transform .55s var(--ease)}
+.pot{transition:transform .5s var(--spring)}
+.guest .in{animation:arrive .5s var(--ease) var(--d,0ms) backwards}
+.guest.out .in{animation:leave .28s ease-in forwards}
+@keyframes arrive{from{transform:translateY(190px);opacity:0}}
+@keyframes leave{to{transform:translateY(170px);opacity:0}}
+.swap{animation:swap .42s var(--spring)}
+@keyframes swap{0%{transform:scale(.55) rotate(-24deg)}}
+.more{position:absolute;right:max(-42px,calc((100% - 100vw)/2 + 10px));bottom:2px;font:400 26px/.86 var(--big);text-align:right}
+.more.long{font-size:21px}
+.ai{font-size:13px;line-height:1.35;text-align:center;padding:3px 0 2px}
+
+/* the counter: what to buy */
+.counter{background:var(--paper);padding:10px var(--gut) 18px;display:grid;gap:8px 14px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.counter>*{grid-column:1/-1}
+.counter .need{grid-column:1}.counter .buy{grid-column:2}
+.counter.full .need,.counter.full .buy{grid-column:1/-1}
+.need strong{display:block;width:max-content;font:400 54px/.8 var(--big);padding-top:.2em;white-space:nowrap}
+.need>span{display:block;font-weight:600;line-height:1.25;font-size:16px}
+.need em{font-style:normal;font-weight:800;font-size:18px}
+.draft{font-size:16px;line-height:1.3;font-weight:600;margin-top:5px;max-width:15.5em}
+.full .draft{max-width:none}
+.packs{display:flex;align-items:flex-end;flex-wrap:wrap;gap:6px 12px;min-width:0}
+.packs li{display:grid;gap:3px;justify-items:start}
+.packs .row.many{flex-wrap:nowrap}
+.packs .row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:5px}
+.packs img{height:var(--h);width:auto;max-width:none;filter:drop-shadow(0 3px 3px #2b0f3533)}
+.packs p{font-size:15px;line-height:1.2;font-weight:600;white-space:nowrap}
+.packs small{display:block;font-size:13px;font-weight:400;white-space:normal;width:0;min-width:max(100%,104px);line-height:1.2}
+.blank{height:var(--h);aspect-ratio:.75;border-radius:10px;background:var(--nimbu);display:grid;place-items:center;font:400 calc(var(--h)*.27)/1 var(--big);text-align:center;padding-top:.12em}
+.blank.master{background:var(--ink);color:var(--nimbu)}
+.times{font:400 calc(var(--g)*.46)/1 var(--big);align-self:center;padding:.1em 0 0 .06em}
+.counter .send{order:1}.counter .sum{order:2}.counter .nudge{order:3}
+.sum{font-size:16px;line-height:1.3}
+.sum b{font-weight:800}
+.send{display:grid;gap:2px}
+.send .btn{width:100%}
+details{font-size:16px}
+summary{min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-weight:600;text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:2px;list-style:none}
+summary::-webkit-details-marker{display:none}
+.msg{background:#EEF3C4;border-radius:22px;padding:16px 18px;white-space:pre-line;font-size:16px;line-height:1.45}
+.copy{border:2px solid var(--ink);background:none;border-radius:99px;min-height:46px;padding:4px 20px;font-weight:800;margin-top:10px;cursor:pointer}
+.copy:focus-visible{border-radius:99px}
+.nudge{border-top:3px solid var(--ink);padding-top:10px;font-weight:600;line-height:1.35}
+.nudge b{font-weight:800}
+.nudge a{display:flex;align-items:center;min-height:44px;font-weight:800}
+
+/* rest of the page */
+section{scroll-margin-top:0}
+.sec{padding:56px var(--gut) 0}
+h2{font:400 clamp(44px,11.6vw,92px)/.86 var(--big);padding-top:.16em;text-wrap:balance}
+h2+p{margin-top:10px;max-width:34em}
+.shelf{--sh:170px;margin:28px calc(var(--gut)*-1) 0}
+.shelf h3{padding:0 var(--gut)}
+.shelf h3 img{height:52px;width:auto;margin-bottom:12px}
+.shelf ul{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}
+.shelf ul:focus-visible{outline-offset:-4px}
+.shelf li{flex:0 0 auto;scroll-snap-align:start;display:grid;grid-template-rows:var(--sh,200px) auto;min-width:168px}
+.shelf .on{display:flex;align-items:flex-end;gap:8px;padding:0 var(--gut);border-bottom:6px solid var(--ink)}
+.shelf .on img{width:auto;height:calc(var(--sh,200px)*var(--k,1)*.9);max-width:none}
+.shelf .cap{padding:10px var(--gut) 0;line-height:1.35;max-width:270px}
+.shelf b{display:block;font-weight:800;font-size:19px;line-height:1.2}
+.shelf .hi{font-weight:600}
+.shelf a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.shelf .soon{display:block;font-size:15px}
+.grain{width:calc(var(--sh,200px)*.78);aspect-ratio:1;border-radius:50%;margin-bottom:12px;background:url(../assets/grain-motidana.webp) 50% 96.5%/261% no-repeat}
+.shelf .on img.clear{height:calc(var(--sh,200px)*.86);margin-bottom:8px}
+
+.cook{display:grid;grid-template-columns:1fr 1fr;gap:22px 14px;margin-top:22px}
+.cook figure:first-child{grid-column:1/-1}
+.cook .pic{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:9/16;background:var(--ink)}
+.cook .pic>img,.cook video{width:100%;height:100%;object-fit:cover}
+.cook figure:first-child .pic{aspect-ratio:1}
+.cook .sq .pic{aspect-ratio:1}
+.play{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer}
+.play::before{content:"";position:absolute;left:12px;bottom:12px;width:60px;height:60px;border-radius:50%;background:var(--nimbu)}
+.play::after{content:"";position:absolute;left:34px;bottom:29px;border-left:22px solid var(--ink);border-top:13px solid transparent;border-bottom:13px solid transparent}
+.play:focus-visible{outline-offset:-8px;outline-color:var(--nimbu);border-radius:22px}
+.cook figcaption{padding-top:6px;font-weight:800;font-size:18px;line-height:1.25}
+.ask-link{display:flex;align-items:center;min-height:44px;border:0;padding:0;background:none;font-weight:600;font-size:16px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em;cursor:pointer}
+
+.fam img{border-radius:22px;width:100%;margin-top:18px}
+.fam p{max-width:36em}
+.fam .say p+p{margin-top:12px}
+.fam .say{margin-top:16px}
+
+.bulk{background:var(--nimbu);margin-top:64px;padding:44px var(--gut) 40px}
+.kg{font:400 min(36vw,330px)/.74 var(--big);padding:.2em 0 .17em;display:block;white-space:nowrap}
+.bulk h2{padding-top:.1em}
+.bulk img{border-radius:22px;width:100%;margin-top:20px}
+.bulk .say>p{margin-top:14px;max-width:34em}
+.bulk .btn{margin-top:20px}
+
+.end{padding:44px var(--gut) 34px}
+.tel{display:inline-block;font:400 min(16.2vw,190px)/.86 var(--big);padding-top:.16em;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.tel:hover{text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:.1em}
+.end dl{display:grid;gap:14px;margin-top:22px}
+.end dt{font-weight:800}
+.end dd a{display:inline-flex;align-items:center;min-height:44px}
+.fine{margin-top:26px;font-size:15px;color:var(--ink2);max-width:60em}
+.noscript{background:#fff;border-radius:22px;padding:14px 18px;margin:8px 0;font-size:16px}
+
+@media(max-width:359px){h1{font-size:40px}.num{--n:104px}.num[data-len="3"]{--n:84px}.num[data-len="4"]{--n:66px}.top .rr{width:80px}.top .sm{width:41px}.top nav a{padding:0 6px;font-size:15px}.top nav a:last-child{margin-right:-6px}.need strong{font-size:44px}}
+/* two columns */
+@media(min-width:720px){
+  :root{--gut:28px}
+  .top{height:64px;gap:14px}.top .rr{width:118px}.top .sm{width:62px}
+  .top nav a{padding:0 14px;font-size:17px}.top nav a:last-child{margin-right:-14px}
+  .wide{display:flex!important}
+  .floor{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;padding-block:18px}
+  .stage{width:min(100%,calc(100dvh - 400px));min-width:320px;grid-column:2;grid-row:1/span 3;margin:0 auto}
+  .dishes{margin-inline:-8px}
+  .dishes div{flex-wrap:wrap;padding-inline:0;row-gap:12px}
+  .ai{grid-column:2;padding-top:10px}
+  .more{right:-18px}
+  .counter{gap:12px 32px;padding-block:20px 26px}
+  .need strong{font-size:76px}
+  .shelf{--sh:240px}
+  .cook{grid-template-columns:repeat(6,1fr);gap:26px 18px}
+  .cook figure,.cook figure:first-child{grid-column:span 2}
+  .cook figure:first-child .pic{aspect-ratio:9/16}
+  .cook .sq{grid-column:span 3}.cook .sq .pic{aspect-ratio:3/2}
+  .end dl{grid-template-columns:auto 1fr 1fr;gap:24px 48px}
+  .sec{padding-top:84px}
+}
+@media(min-width:960px) and (max-width:1199px){
+  h1{font-size:74px}.num{--n:200px;height:150px}.num[data-len="3"]{--n:158px}.num[data-len="4"]{--n:120px}
+  .count,.dishes{margin-top:18px}
+  .dishes div{flex-wrap:nowrap;gap:0}.dishes label{flex:1 1 0;min-width:0}.dishes input{left:calc(50% - 30px)}
+}
+@media(min-width:1200px){
+  :root{--gut:clamp(40px,4.4vw,88px)}
+  body{font-size:18px}
+  .floor{grid-template-columns:minmax(0,660px) minmax(0,1fr);column-gap:32px;padding-block:12px 8px;min-height:calc(100dvh - 64px - 262px)}
+  .ask{justify-content:flex-start;gap:34px}
+  h1{font-size:104px}
+  .num{--n:270px;height:200px;border-bottom-width:8px}
+  .num[data-len="3"]{--n:216px}.num[data-len="4"]{--n:164px}
+  .count{margin-top:20px;grid-template-columns:64px minmax(0,1fr) 64px;gap:16px}
+  .step{width:64px;height:64px}
+  .dishes{margin-top:20px}
+  .dishes legend{position:static;width:auto;height:auto;clip-path:none;font-weight:800;font-size:20px;padding:0 0 0 8px;margin-bottom:10px}
+  .dishes div{flex-wrap:nowrap;justify-content:space-between;gap:0;overflow:visible;padding:0}
+  .dishes label{flex:0 0 84px;font-size:16px}
+  .dishes i{width:70px;height:70px}.dishes input{width:70px;height:70px;left:7px}
+  .stage{width:min(100%,calc(100dvh - 64px - 262px - 46px))}
+  .ai{padding-top:4px}
+  .more{right:-3.4vw;bottom:0;font-size:50px}.more.long{font-size:42px}
+  .counter,.counter.full{grid-template-columns:var(--need,380px) minmax(0,1fr) 310px;grid-template-rows:auto auto 1fr;gap:0 52px;min-height:262px;padding-block:16px 16px;align-items:start}
+  .counter .need,.counter.full .need{grid-area:1/1/4/2;padding-top:10px}.counter .buy,.counter.full .buy{grid-area:1/2/4/3}
+  .counter .sum{grid-area:1/3;text-align:center;padding:26px 0 12px;font-size:17px}.sum b{display:block}
+  .counter .send{grid-area:2/3}
+  .need strong{font-size:112px}.need strong.long{font-size:80px}
+  .need em{font-size:24px;display:block}.draft{max-width:none;font-size:17px}
+  .ai{font-size:14px}
+  .buy{display:grid;min-height:224px;align-items:end}
+  .packs{gap:8px 20px}.packs .row{gap:8px}
+  .packs p{font-size:17px}
+  .counter .nudge{grid-area:4/1/5/4;display:flex;gap:24px;align-items:center;margin-top:10px;padding-top:4px}
+  .sec{padding-top:120px}
+  .shelf{--sh:min(270px,15.8vw);margin:44px 0 0;display:grid;grid-template-columns:200px minmax(0,1fr);align-items:end}
+  .shelf h3{align-self:start;padding:0;padding-top:calc(var(--sh)*.42)}
+  .shelf h3 img{height:auto;width:140px;margin:0}
+  .shelf ul{overflow:visible}
+  .shelf li{flex:1 1 auto;min-width:0}
+  .shelf .on{padding:0 22px 0 0}.shelf .cap{padding:12px 22px 0 0;max-width:230px}
+  .cook{grid-template-columns:1fr 1fr 1fr 1.25fr;grid-template-rows:1fr 1fr;gap:22px}
+  .cook figure,.cook figure:first-child{grid-column:auto;grid-row:1/3}
+  .cook .sq{grid-column:4;grid-row:auto}
+  .cook .sq .pic{aspect-ratio:auto;height:calc(100% - 82px);min-height:0}
+  .cook .sq{display:grid;grid-template-rows:minmax(0,1fr) auto}
+  .cook .sq .pic{height:auto}.cook .sq .pic>img{position:absolute;inset:0}
+  .fam{display:grid;grid-template-columns:5fr 7fr;column-gap:64px;align-items:center}
+  .fam img{margin:0;grid-column:2;grid-row:1/3}
+  .fam h2{align-self:end}.fam .say{align-self:start}
+  .bulk{margin-top:120px;padding-block:56px;display:grid;grid-template-columns:1fr minmax(0,38vw);column-gap:56px;align-items:center}
+  .bulk img{margin:0}
+  .kg{font-size:min(19.5vw,330px)}
+  .end{padding-block:72px 48px}
+}
+@media(min-width:1200px) and (max-height:800px){
+  h1{font-size:84px}.num{--n:204px;height:150px}.num[data-len="3"]{--n:168px}.num[data-len="4"]{--n:128px}
+  .count,.dishes{margin-top:10px}.dishes legend{margin-bottom:6px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#log">Seedha ginti par jaaiye</a>
+<header class="top">
+  <img class="rr" src="../assets/logo-royal-ratan-480.webp" width="480" height="167" alt="Royal Ratan">
+  <img class="sm" src="../assets/logo-sachamoti-320.webp" width="320" height="241" alt="Sachamoti">
+  <nav aria-label="Page">
+    <a href="#packs">Packs</a><a href="#recipes">Recipes</a><a class="wide" href="#parivaar">Parivaar</a><a href="#bulk">Bulk</a><a class="wide" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="tool" aria-labelledby="h1">
+  <div class="floor">
+    <div class="ask">
+      <h1 id="h1">Kitne<br>log?</h1>
+      <label class="num" data-len="2"><span aria-hidden="true">20</span><input id="log" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="off" value="20" aria-label="Kitne log? Number likhiye"></label>
+    </div>
+    <div class="count">
+      <button class="step minus" type="button" aria-label="Ek kam"></button>
+      <input id="slide" type="range" min="1" max="100" value="20" aria-label="Kitne log" aria-valuetext="20 log">
+      <button class="step plus" type="button" aria-label="Ek zyada"></button>
+    </div>
+    <fieldset class="dishes">
+      <legend>Kya bana rahe hain?</legend>
+      <div id="dishes"><!--S:dishes--><label><input type="radio" name="dish" value="khichdi" checked=""><i><img src="../assets/dish-khichdi-480.webp" width="900" height="706" alt="" style="height:auto;width:194.0%;left:-46.6%;top:-14.7%"></i><b>Khichdi</b></label><label><input type="radio" name="dish" value="vada"><i><img src="../assets/dish-vada-480.webp" width="900" height="672" alt="" style="height:auto;width:104%;left:-2%;top:12%"></i><b>Vada</b></label><label><input type="radio" name="dish" value="poha"><i><img src="../assets/dish-poha-480.webp" width="900" height="691" alt="" style="height:auto;width:209.3%;left:-53.7%;top:-8.1%"></i><b>Poha</b></label><label><input type="radio" name="dish" value="kheer"><i><img src="../assets/photo-kheer.webp" width="900" height="1600" alt="" style="height:auto;width:144.2%;left:-26.9%;top:-76.6%"></i><b>Kheer</b></label><label><input type="radio" name="dish" value="falooda"><i><img src="../assets/photo-falooda.webp" width="900" height="1600" alt="" style="height:auto;width:195.7%;left:-94.3%;top:-117.4%"></i><b>Falooda</b></label><label><input type="radio" name="dish" value="pulav"><i><img src="../assets/recipes/mordhan-pulav.webp" width="1500" height="1500" alt="" style="height:auto;width:159.6%;left:-37.2%;top:-23.4%" loading="lazy"></i><b>Fruit pulav</b></label><label><input type="radio" name="dish" value="kalakand"><i><img src="../assets/recipes/kalakand.webp" width="1500" height="1500" alt="" style="height:auto;width:144.2%;left:-17.3%;top:-23.1%" loading="lazy"></i><b>Kalakand</b></label><!--E:dishes--></div>
+    </fieldset>
+    <div class="stage">
+      <svg id="svg" viewBox="-500 -500 1000 1000" role="img" aria-label="Upar se dekha hua khana: beech mein khichdi, chaaron taraf 20 log">
+        <defs>
+          <radialGradient id="steel"><stop offset=".8" stop-color="#8E9BA1"/><stop offset=".87" stop-color="#F7FAFA"/><stop offset=".93" stop-color="#C3CDD1"/><stop offset="1" stop-color="#EEF3F4"/></radialGradient>
+          <clipPath id="bowl"><circle r="83"/></clipPath>
+          <pattern id="srv" width="1" height="1" patternContentUnits="objectBoundingBox"><rect width="1" height="1" fill="#fff"/><image id="srvimg" preserveAspectRatio="none" href="../assets/dish-khichdi-480.webp" x="-0.6789473684210525" y="-0.2894736842105263" width="2.3684210526315788" height="1.8578947368421053"/></pattern>
+          <!-- One guest seen from above. The table is towards -y, so the right hand (+x) reaches the thali. -->
+          <g id="body">
+            <circle cy="-62" r="31" fill="#fff" stroke="#9FACB2" stroke-width="3"/>
+            <circle cy="-62" r="24" fill="#DDE5E8"/>
+            <circle cy="-62" r="20" fill="url(#srv)"/>
+            <path d="M-47-8Q-46-34-14-31L14-31Q46-34 47-8Q44 14 0 14Q-44 14-47-8Z" style="fill:var(--l)"/>
+            <path d="M31 4Q45-20 26-38" fill="none" stroke-width="15" stroke-linecap="round" style="stroke:var(--c)"/>
+            <path d="M-31 4Q-44-8-36-20" fill="none" stroke-width="15" stroke-linecap="round" style="stroke:var(--c)"/>
+            <circle cx="22" cy="-43" r="8" style="fill:var(--s)"/>
+            <circle cx="-34" cy="-24" r="7.5" style="fill:var(--s)"/>
+            <ellipse cy="7" rx="37" ry="21" style="fill:var(--c)"/>
+          </g>
+          <g id="p0"><use href="#body"/><circle cx="-19" cy="4" r="5" style="fill:var(--s)"/><circle cx="19" cy="4" r="5" style="fill:var(--s)"/><circle cy="4" r="19.5" style="fill:var(--h)"/></g>
+          <g id="p1"><use href="#body"/><circle cy="3" r="19.5" style="fill:var(--h)"/><circle cy="21" r="14" fill="#fff"/><circle cy="21" r="10" style="fill:var(--h)"/></g>
+          <g id="p2"><use href="#body"/><path d="M8 14Q30 18 33-2Q34-14 27-20" fill="none" stroke-width="9" stroke-linecap="round" style="stroke:var(--h)"/><circle cy="4" r="19.5" style="fill:var(--h)"/><circle cx="26" cy="-22" r="5" fill="#fff"/></g>
+          <g id="p3"><use href="#body"/><path d="M-22 6Q-24 30 0 31Q24 30 22 6Z" style="fill:var(--l)"/><circle cy="4" r="22" style="fill:var(--l)"/><circle cy="3" r="22" fill="none" stroke="#fff" stroke-width="3.5" stroke-dasharray="62 80" stroke-dashoffset="-73" stroke-linecap="round"/><path d="M-15-6Q0-26 15-6Q0-1-15-6Z" style="fill:var(--h)"/></g>
+          <g id="p4"><use href="#body"/><circle cx="-19" cy="4" r="5" style="fill:var(--s)"/><circle cx="19" cy="4" r="5" style="fill:var(--s)"/><circle cy="4" r="19.5" fill="#E9E6EA"/><circle cy="6" r="11.5" style="fill:var(--s)"/></g>
+          <g id="p5"><g transform="translate(0 -6) scale(.84)"><use href="#body"/><circle cx="-20" cy="9" r="10" style="fill:var(--h)"/><circle cx="20" cy="9" r="10" style="fill:var(--h)"/><circle cy="3" r="19.5" style="fill:var(--h)"/><path d="M0-16V22" stroke-width="2.5" style="stroke:var(--s)"/></g></g>
+        </defs>
+        <g class="mat" id="mat" style="transform:scale(4.462)"><circle r="100" fill="#CBDC3A"/><circle r="94.6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0 6.604"/></g>
+        <g id="guests"><!--S:guests--><g class="guest" data-a="0" style="transform: rotate(0deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:0ms"><use href="#p1" style="--c:#C21E5B;--l:#8F1443;--s:#8F5636;--h:#24121F"></use></g></g><g class="guest" data-a="18" style="transform: rotate(18deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:28ms"><use href="#p5" style="--c:#17774A;--l:#0E5434;--s:#B97A50;--h:#24121F"></use></g></g><g class="guest" data-a="36" style="transform: rotate(36deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:56ms"><use href="#p4" style="--c:#F7A6BE;--l:#D97795;--s:#A66A44;--h:#24121F"></use></g></g><g class="guest" data-a="54" style="transform: rotate(54deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:84ms"><use href="#p0" style="--c:#FFFFFF;--l:#CDD2E0;--s:#D29A6C;--h:#4A2A22"></use></g></g><g class="guest" data-a="72" style="transform: rotate(72deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:112ms"><use href="#p0" style="--c:#2B8FC9;--l:#1B6A99;--s:#8F5636;--h:#24121F"></use></g></g><g class="guest" data-a="90" style="transform: rotate(90deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:140ms"><use href="#p2" style="--c:#F2701D;--l:#C04F0B;--s:#B97A50;--h:#24121F"></use></g></g><g class="guest" data-a="108" style="transform: rotate(108deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:168ms"><use href="#p3" style="--c:#CF1F2E;--l:#981420;--s:#A66A44;--h:#24121F"></use></g></g><g class="guest" data-a="126" style="transform: rotate(126deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:196ms"><use href="#p0" style="--c:#2F3E9E;--l:#212C73;--s:#D29A6C;--h:#24121F"></use></g></g><g class="guest" data-a="144" style="transform: rotate(144deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:224ms"><use href="#p2" style="--c:#7A2E9B;--l:#571D70;--s:#8F5636;--h:#4A2A22"></use></g></g><g class="guest" data-a="162" style="transform: rotate(162deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:252ms"><use href="#p2" style="--c:#2F3E9E;--l:#212C73;--s:#B97A50;--h:#24121F"></use></g></g><g class="guest" data-a="180" style="transform: rotate(180deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:280ms"><use href="#p1" style="--c:#7A2E9B;--l:#571D70;--s:#A66A44;--h:#24121F"></use></g></g><g class="guest" data-a="198" style="transform: rotate(198deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:308ms"><use href="#p5" style="--c:#C21E5B;--l:#8F1443;--s:#D29A6C;--h:#24121F"></use></g></g><g class="guest" data-a="216" style="transform: rotate(216deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:336ms"><use href="#p4" style="--c:#17774A;--l:#0E5434;--s:#8F5636;--h:#24121F"></use></g></g><g class="guest" data-a="234" style="transform: rotate(234deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:364ms"><use href="#p1" style="--c:#F7A6BE;--l:#D97795;--s:#B97A50;--h:#4A2A22"></use></g></g><g class="guest" data-a="252" style="transform: rotate(252deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:392ms"><use href="#p3" style="--c:#FFFFFF;--l:#CDD2E0;--s:#A66A44;--h:#24121F"></use></g></g><g class="guest" data-a="270" style="transform: rotate(270deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:420ms"><use href="#p0" style="--c:#2B8FC9;--l:#1B6A99;--s:#D29A6C;--h:#24121F"></use></g></g><g class="guest" data-a="288" style="transform: rotate(288deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:448ms"><use href="#p1" style="--c:#F2701D;--l:#C04F0B;--s:#8F5636;--h:#24121F"></use></g></g><g class="guest" data-a="306" style="transform: rotate(306deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:476ms"><use href="#p5" style="--c:#CF1F2E;--l:#981420;--s:#B97A50;--h:#24121F"></use></g></g><g class="guest" data-a="324" style="transform: rotate(324deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:504ms"><use href="#p4" style="--c:#F2701D;--l:#C04F0B;--s:#A66A44;--h:#4A2A22"></use></g></g><g class="guest" data-a="342" style="transform: rotate(342deg) translate(0px, 374.6px) scale(1.141);"><g class="in" style="--d:532ms"><use href="#p0" style="--c:#CF1F2E;--l:#981420;--s:#D29A6C;--h:#24121F"></use></g></g><!--E:guests--></g>
+        <g class="pot" id="pot" style="transform:scale(2.375)"><g id="lid">
+          <path d="M-97-21Q-110-19-110 0Q-110 19-97 21M97-21Q110-19 110 0Q110 19 97 21" fill="none" stroke="#7D8A90" stroke-width="7" stroke-linecap="round"/>
+          <circle r="100" fill="url(#steel)"/><circle r="84" fill="#F3F6F6"/>
+          <g clip-path="url(#bowl)"><image id="potimg" preserveAspectRatio="none" href="../assets/dish-khichdi-480.webp" x="-162.20689655172413" y="-108.62068965517241" width="325.86206896551727" height="255.6206896551724"/></g>
+        </g></g>
+      </svg>
+      <p class="more" id="more" hidden></p>
+    </div>
+    <p class="ai">Khichdi, vada, poha: Dish image made with AI. Serving suggestion.</p>
+  </div>
+
+  <div class="counter" id="counter">
+    <div class="need" id="need">
+      <strong id="amt">1.2 kg</strong>
+      <span><em id="what">sabudana</em> <span id="calc">20 log x 60 g</span></span>
+      <p class="draft">Draft amounts. Royal Ratan will confirm them.</p>
+    </div>
+    <div class="buy">
+      <ul class="packs" id="packlist"><!--S:packs--><li><div class="row"><img width="360" height="482" src="../assets/rr_sabudana_1kg-360.webp" alt="Royal Ratan Sabudana 1 kg pack" style="--h: 96.0px;"></div><p>1 kg</p></li><li><div class="row"><img width="360" height="482" src="../assets/rr_sabudana_200g-360.webp" alt="Royal Ratan Sabudana 200 g pack" style="--h: 65.3px;"></div><p>200 g</p></li><!--E:packs--></ul>
+    </div>
+    <p class="sum" id="sum"><b>Royal Ratan Sabudana.</b> Packs mein 1.2 kg.</p>
+    <div class="send">
+      <a class="btn" id="wa" href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%0ADish%3A%20Sabudana%20khichdi%0AKitne%20log%3A%2020%0ASabudana%20chahiye%3A%201.2%20kg%20(website%20ka%20draft%20hisaab)%0APacks%3A%20Royal%20Ratan%20Sabudana%0A-%201%20kg%20x%201%0A-%20200%20g%20x%201%0ATotal%3A%201.2%20kg%0AKya%20yeh%20mil%20jayega%3F" target="_blank" rel="noopener">WhatsApp par order bhejiye</a>
+      <details><summary>Message padhiye</summary><p class="msg" id="msg">Namaste Royal Ratan!
+Dish: Sabudana khichdi
+Kitne log: 20
+Sabudana chahiye: 1.2 kg (website ka draft hisaab)
+Packs: Royal Ratan Sabudana
+- 1 kg x 1
+- 200 g x 1
+Total: 1.2 kg
+Kya yeh mil jayega?</p><button class="copy" type="button" id="copy">Message copy kariye</button></details>
+    </div>
+    <p class="nudge" id="nudge" hidden></p>
+    <noscript><p class="noscript">Ginti ke liye JavaScript chahiye. Draft amounts, ek vyakti ke liye: khichdi 60 g, vada 50 g, kheer 20 g, falooda 15 g sabudana; poha 60 g; fruit pulav 50 g mordhan; kalakand 25 g coconut powder. Royal Ratan will confirm them. <a href="https://wa.me/917999837643">WhatsApp par poochhiye</a></p></noscript>
+    <p class="vh" role="status" id="live"></p>
+  </div>
+</section>
+
+<section class="sec" id="packs" aria-labelledby="h-packs">
+  <h2 id="h-packs">2 brand, 11 cheezein.</h2>
+  <div class="shelf">
+    <h3><img src="../assets/logo-royal-ratan-480.webp" width="480" height="167" alt="Royal Ratan" loading="lazy"></h3>
+    <ul tabindex="0" aria-label="Royal Ratan ke packs">
+      <li><div class="on"><img src="../assets/rr_sabudana_1kg-360.webp" width="360" height="481" alt="Royal Ratan Sabudana 1 kg pack" loading="lazy"><img style="--k:.84" src="../assets/rr_sabudana_500g-360.webp" width="360" height="482" alt="500 g pack" loading="lazy"><img style="--k:.68" src="../assets/rr_sabudana_200g-360.webp" width="360" height="482" alt="200 g pack" loading="lazy"></div>
+        <div class="cap"><b>Sabudana</b>1 kg, 500 g, 200 g<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Royal%20Ratan%20Sabudana%20(1%20kg%2C%20500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Royal Ratan Sabudana (1 kg, 500 g, 200 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img style="--k:.84" src="../assets/rr_mordhan_500g-360.webp" width="360" height="481" alt="Royal Ratan Mordhan 500 g pack" loading="lazy"></div>
+        <div class="cap"><b>Mordhan</b>500 g<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Royal%20Ratan%20Mordhan%20(500%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Royal Ratan Mordhan (500 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img class="clear" src="../assets/grain-clear.webp" width="600" height="600" alt="Glass aur Ceylon, dono clear sabudana types ke daane" loading="lazy"></div>
+        <div class="cap"><b>Glass Sabudana, Ceylon Sabudana</b>Dono 500 g, 200 g<span class="soon">Pack photo coming soon</span><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Royal%20Ratan%20Glass%20Sabudana%20aur%20Ceylon%20Sabudana%20(500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Royal Ratan Glass Sabudana aur Ceylon Sabudana (500 g, 200 g)">Poochhiye</a></div></li>
+    </ul>
+  </div>
+  <div class="shelf">
+    <h3><img src="../assets/logo-sachamoti-320.webp" width="320" height="241" alt="Sachamoti" loading="lazy"></h3>
+    <ul tabindex="0" aria-label="Sachamoti ke packs">
+      <li><div class="on"><img style="--k:.84" src="../assets/sm_sabudana_500g-360.webp" width="360" height="481" alt="Sachamoti Sabudana 500 g pack" loading="lazy"></div>
+        <div class="cap"><b>Sabudana</b>1 kg, 500 g, 200 g<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Sabudana%20(1%20kg%2C%20500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Sabudana (1 kg, 500 g, 200 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img style="--k:.84" src="../assets/sm_poha_500g-360.webp" width="360" height="482" alt="Sachamoti Poha 500 g pack" loading="lazy"></div>
+        <div class="cap"><b>Poha</b>1 kg, 500 g<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Poha%20(1%20kg%2C%20500%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Poha (1 kg, 500 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img style="--k:.84" src="../assets/sm_mordhan_500g-360.webp" width="360" height="482" alt="Sachamoti Mordhan 500 g pack" loading="lazy"></div>
+        <div class="cap"><b>Mordhan</b>500 g, 200 g<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Mordhan%20(500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Mordhan (500 g, 200 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img src="../assets/sm_coconut_powder_1kg-360.webp" width="360" height="482" alt="Sachamoti Coconut Powder 1 kg pack" loading="lazy"></div>
+        <div class="cap"><b>Coconut Powder</b>1 kg<br><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Coconut%20Powder%20(1%20kg)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Coconut Powder (1 kg)">Poochhiye</a></div></li>
+      <li><div class="on"><div class="grain" role="img" aria-label="Motidana ke daane"></div></div>
+        <div class="cap"><b>Motidana</b>500 g, 200 g<span class="soon">Pack photo coming soon</span><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Motidana%20(500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Motidana (500 g, 200 g)">Poochhiye</a></div></li>
+      <li><div class="on"><img class="clear" src="../assets/grain-clear.webp" width="600" height="600" alt="Glass aur Ceylon, dono clear sabudana types ke daane" loading="lazy"></div>
+        <div class="cap"><b>Glass, Ceylon Sabudana</b>Glass 200 g. Ceylon 500 g, 200 g<span class="soon">Pack photo coming soon</span><a href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Mujhe%20Sachamoti%20Glass%20Sabudana%20(200%20g)%20aur%20Ceylon%20Sabudana%20(500%20g%2C%20200%20g)%20ke%20baare%20mein%20poochhna%20hai." data-ask="Sachamoti Glass Sabudana (200 g) aur Ceylon Sabudana (500 g, 200 g)">Poochhiye</a></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="recipes" aria-labelledby="h-rec">
+  <h2 id="h-rec">Aaj kya banega?</h2>
+  <div class="cook">
+    <figure><div class="pic"><img src="../assets/photo-dahi-vada.webp" width="900" height="1600" alt="Mitti ki plate mein sabudana dahi vada" loading="lazy"><button class="play" type="button" data-v="dahi-vada" aria-label="Dahi vada ka video chalaiye"></button></div><figcaption>Sabudana dahi vada</figcaption><button class="ask-link" type="button" data-dish="vada">Kitna lagega?</button></figure>
+    <figure><div class="pic"><img src="../assets/photo-kheer.webp" width="900" height="1600" alt="Teen katori kheer, saath mein sabudana aur mordhan" loading="lazy"><button class="play" type="button" data-v="kheer" aria-label="Kheer ka video chalaiye"></button></div><figcaption>Sabudana kheer</figcaption><button class="ask-link" type="button" data-dish="kheer">Kitna lagega?</button></figure>
+    <figure><div class="pic"><img src="../assets/photo-falooda.webp" width="900" height="1600" alt="Glass mein strawberry falooda" loading="lazy"><button class="play" type="button" data-v="falooda" aria-label="Falooda ka video chalaiye"></button></div><figcaption>Strawberry falooda</figcaption><button class="ask-link" type="button" data-dish="falooda">Kitna lagega?</button></figure>
+    <figure class="sq"><div class="pic"><img src="../assets/recipes/mordhan-pulav.webp" width="1500" height="1500" alt="Plate mein mordhan ka fruit pulav" loading="lazy"></div><div><figcaption>Fruit pulav</figcaption><button class="ask-link" type="button" data-dish="pulav">Kitna lagega?</button></div></figure>
+    <figure class="sq"><div class="pic"><img src="../assets/recipes/kalakand.webp" width="1500" height="1500" alt="Plate mein coconut kalakand" loading="lazy"></div><div><figcaption>Kalakand</figcaption><button class="ask-link" type="button" data-dish="kalakand">Kitna lagega?</button></div></figure>
+  </div>
+</section>
+
+<section class="sec fam" id="parivaar" aria-labelledby="h-fam">
+  <h2 id="h-fam">1 parivaar, 3 directors.</h2>
+  <img src="../assets/photo-directors.webp" width="1280" height="853" alt="Royal Ratan Industries ki teen directors, apni Indore factory mein packs ke saath" loading="lazy">
+  <div class="say">
+    <p>Yeh kaam late Smt. Chandrakanta Sabu ne Indore mein shuru kiya. Unke bete Shri Rajkumar Sabu ne marketing aur distribution khada kiya.</p>
+    <p>Jyotibala Sabu, Himja Maheshwari aur Monica Jhawar ne Royal Ratan Industries shuru ki. Aaj wahi iski directors hain.</p>
+  </div>
+</section>
+
+<section class="bulk" id="bulk" aria-labelledby="h-bulk">
+  <div class="say">
+    <h2 id="h-bulk"><span class="kg">25 kg</span> ka master pack.</h2>
+    <p>Coconut powder ka master pack 15 kg ka hai. Saman Nemawar Road, Indore ki 50,000 sq ft facility se aata hai.</p>
+    <p><b>Distributor banna hai?</b> FSSAI licence, GST registration aur firm ke documents taiyaar rakhiye.</p>
+    <a class="btn" href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan!%20Bulk%20enquiry.%0AProduct%3A%0AKitna%20chahiye%3A%0ASheher%3A%0AFirm%20ka%20naam%3A" data-bulk>Bulk enquiry bhejiye</a>
+  </div>
+  <img src="../assets/factory/silos.webp" width="1280" height="984" alt="Indore facility ke andar steel silos" loading="lazy">
+</section>
+</main>
+
+<footer class="end" id="contact">
+  <h2 class="vh">Contact</h2>
+  <p>WhatsApp</p>
+  <a class="tel" href="https://wa.me/917999837643?text=Namaste%20Royal%20Ratan%2C%20mujhe%20packs%20ke%20baare%20mein%20poochhna%20hai.">79998 37643</a>
+  <dl>
+    <div><dt>Phone, email</dt><dd><a href="tel:+917314249846">0731 424 9846</a><br><a href="mailto:royalratanindustries@gmail.com">royalratanindustries@gmail.com</a></dd></div>
+    <div><dt>Office</dt><dd>112-113, Shekhar Central, Palasia Square, Indore 452001</dd></div>
+    <div><dt>Factory</dt><dd>400/1/2, Badiyakima, Indore 452016</dd></div>
+  </dl>
+  <p class="fine">Khichdi, vada aur poha ki dish images AI se bani hain. Serving suggestion. Baaki photos aur videos camera se li gayi hain.</p>
+</footer>
+
+<script>
+/* ==== KITNE LOG: arithmetic (tested on its own) ==== */
+/* DRAFT dry amounts, grams per person. Royal Ratan will confirm these.
+   Change them here only. The page always shows "Draft amounts. Royal Ratan will confirm them." */
+const DRAFT_GRAMS_PER_PERSON = {
+  khichdi: 60,   // sabudana
+  vada: 50,      // sabudana
+  kheer: 20,     // sabudana
+  falooda: 15,   // sabudana
+  poha: 60,      // poha
+  pulav: 50,     // mordhan
+  kalakand: 25   // coconut powder
+};
+/* Real pack sizes in grams. master = the bulk master pack. img = sizes that have a real pack picture. */
+const PRODUCTS = {
+  sabudana: {name:'Royal Ratan Sabudana', word:'sabudana', sizes:[1000,500,200], master:25000, img:{1000:'rr_sabudana_1kg',500:'rr_sabudana_500g',200:'rr_sabudana_200g'}},
+  poha:     {name:'Sachamoti Poha', word:'poha', sizes:[1000,500], master:25000, img:{500:'sm_poha_500g'}},
+  mordhan:  {name:'Sachamoti Mordhan', word:'mordhan', sizes:[500,200], master:25000, img:{500:'sm_mordhan_500g'}},
+  coconut:  {name:'Sachamoti Coconut Powder', word:'coconut powder', sizes:[1000], master:15000, img:{1000:'sm_coconut_powder_1kg'}}
+};
+const MAX_LOG = 9999;
+/* Cover `need` grams the way a shopper would. Leftover counts against a choice, and so does every extra
+   pack (as much as 150 g left over), so 720 g gives one 1 kg pack, not four of 200 g.
+   Every size is a multiple of 100 g. */
+const PACK_BOTHER = 150;
+function choosePacks(need, sizes){
+  const u = 100, coins = sizes.map(s=>s/u), min = Math.max(1, Math.ceil(need/u)), top = min + Math.max(...coins);
+  const best = new Array(top+1).fill(Infinity), from = new Array(top+1).fill(0); best[0] = 0;
+  for(let t=1;t<=top;t++) for(const c of coins) if(c<=t && best[t-c]+1<best[t]){best[t]=best[t-c]+1;from[t]=c}
+  let t = min, cost = Infinity;
+  for(let x=min;x<=top;x++){const c=x*u-need+PACK_BOTHER*best[x]; if(c<cost){cost=c;t=x}}
+  const total = t*u, n = {}; for(;t>0;t-=from[t]) n[from[t]*u]=(n[from[t]*u]||0)+1;
+  return {total, extra:total-need, packs:Object.entries(n).map(([s,c])=>({size:+s,count:c})).sort((a,b)=>b.size-a.size)};
+}
+function plan(perPerson, people, product){
+  const need = perPerson*people;
+  return {need, ...choosePacks(need, [product.master, ...product.sizes])};
+}
+const fmt = g => g<1000 ? g+' g' : String(+(g/1000).toFixed(3))+' kg';
+/* ==== end of arithmetic ==== */
+
+/* Pictures. pot and srv are round crops [centre x, centre y, radius] in source pixels; fit = show the whole cutout. */
+const DISHES = {
+  khichdi: {label:'Khichdi',  long:'Sabudana khichdi', p:'sabudana', src:'dish-khichdi', ai:1, w:900,h:706, pot:[448,300,232], srv:[448,300,190]},
+  vada:    {label:'Vada',     long:'Sabudana vada',    p:'sabudana', src:'dish-vada',    ai:1, w:900,h:672, pot:[450,336,520], srv:[446,300,176]},
+  poha:    {label:'Poha',     long:'Poha',             p:'poha',     src:'dish-poha',    ai:1, w:900,h:691, pot:[446,250,215], srv:[400,260,180]},
+  kheer:   {label:'Kheer',    long:'Sabudana kheer',   p:'sabudana', src:'photo-kheer',        w:900,h:1600,pot:[480,790,312], srv:[362,735,130]},
+  falooda: {label:'Falooda',  long:'Falooda',          p:'sabudana', src:'photo-falooda',      w:900,h:1600,pot:[664,770,230], srv:[660,760,110]},
+  pulav:   {label:'Fruit pulav', long:'Mordhan fruit pulav', p:'mordhan', src:'recipes/mordhan-pulav', w:1500,h:1500,pot:[820,690,470], srv:[840,700,240]},
+  kalakand:{label:'Kalakand', long:'Coconut kalakand', p:'coconut',  src:'recipes/kalakand',   w:1500,h:1500,pot:[700,760,520], srv:[660,560,200]}
+};
+const WA='https://wa.me/917999837643?text=', A='../assets/';
+const $=id=>document.getElementById(id), still=matchMedia('(prefers-reduced-motion:reduce)');
+const wide=matchMedia('(min-width:1200px)');
+const src=(d,big)=>A+d.src+(d.ai?(big?'-900':'-480'):'')+'.webp';
+let dish='khichdi', log=20;
+
+/* dish buttons */
+if(!$('dishes').querySelector('label'))
+  $('dishes').innerHTML=Object.entries(DISHES).map(([k,d],i)=>{
+    const [x,y,r]=d.pot, s=50/r, st=k==='vada'?'width:104%;left:-2%;top:12%':`width:${(d.w*s).toFixed(1)}%;left:${(50-x*s).toFixed(1)}%;top:${(50-y*s).toFixed(1)}%`;
+    return `<label><input type="radio" name="dish" value="${k}"${i?'':' checked'}><i><img src="${src(d)}" width="${d.w}" height="${d.h}" alt="" style="height:auto;${st}"${i>4?' loading="lazy"':''}></i><b>${d.label}</b></label>`}).join('');
+
+/* ---- seating: rings of guests around the pot, in SVG units (radius 500) ---- */
+const R=463, GAP=31, IN=93, OUT=33, DEPTH=IN+OUT;
+function seating(n){
+  const B=118+134*(1-Math.exp(-n/9)), room=R-B-GAP;
+  const caps=(k,s)=>Array.from({length:k},(_,j)=>{const r=B+GAP+(j*DEPTH+IN)*s;return Math.floor(2*Math.PI*Math.min((r-10*s)/(100*s),(r-62*s)/(66*s)))});
+  let best={s:0};
+  for(let k=1;k<=4;k++){
+    let lo=.2,hi=Math.min(1.95,room/(k*DEPTH));
+    if(caps(k,hi).reduce((a,b)=>a+b)<n) for(let i=0;i<24;i++){const m=(lo+hi)/2;caps(k,m).reduce((a,b)=>a+b)>=n?lo=m:hi=m}else lo=hi;
+    if(lo>best.s+.001) best={s:lo,k};
+  }
+  const {s,k}=best, c=caps(k,s), tot=c.reduce((a,b)=>a+b);
+  const each=c.map(x=>Math.floor(n*x/tot)); for(let j=k-1,l=n-each.reduce((a,b)=>a+b);l>0;j=(j+k-1)%k) if(each[j]<c[j]){each[j]++;l--}
+  const slots=[]; each.forEach((m,j)=>{const r=B+GAP+(j*DEPTH+IN)*s;for(let i=0;i<m;i++)slots.push({r,a:(n===2?90:0)+(i+(j%2)/2)*360/m})});
+  return {B,s,slots,outer:B+GAP+k*DEPTH*s};
+}
+const CLOTH=[['#C21E5B','#8F1443'],['#2F3E9E','#212C73'],['#F2701D','#C04F0B'],['#FFFFFF','#CDD2E0'],['#17774A','#0E5434'],['#7A2E9B','#571D70'],['#CF1F2E','#981420'],['#2B8FC9','#1B6A99'],['#F7A6BE','#D97795']];
+const SKIN=['#B97A50','#8F5636','#D29A6C','#A66A44'];
+const WHO=[1,0,3,2,4,0,1,5,2,0,3,1,0,5,4,2], NS='http://www.w3.org/2000/svg';
+const gBox=$('guests');
+let guests=[...gBox.querySelectorAll('.guest')].map(el=>({el,a:+el.dataset.a}));
+function newGuest(i,d){
+  const g=document.createElementNS(NS,'g'), c=CLOTH[(i*4+Math.floor(i/9))%9];
+  g.setAttribute('class','guest');
+  g.innerHTML=`<g class="in" style="--d:${d}ms"><use href="#p${WHO[(i*7)%16]}" style="--c:${c[0]};--l:${c[1]};--s:${SKIN[(i*3+1)%4]};--h:${i%5===3?'#4A2A22':'#24121F'}"/></g>`;
+  gBox.append(g); return {el:g,a:null};
+}
+function seat(n){
+  const L=seating(n);
+  $('pot').style.transform=`scale(${(L.B/100).toFixed(3)})`;
+  $('mat').style.transform=`scale(${((L.outer+34)/100).toFixed(3)})`;
+  const old=guests.length;
+  while(guests.length>n){const g=guests.pop(); if(still.matches) g.el.remove(); else{g.el.classList.add('out');setTimeout(()=>g.el.remove(),300)}}
+  for(let i=old;i<n;i++) guests.push(newGuest(i,Math.min(500,(i-old)*(n-old>30?7:22))));
+  guests.forEach((g,i)=>{const t=L.slots[i]; g.a=g.a===null?t.a:t.a+360*Math.round((g.a-t.a)/360); g.el.dataset.a=+g.a.toFixed(2); g.el.style.transform=`rotate(${g.a.toFixed(2)}deg) translate(0px,${t.r.toFixed(1)}px) scale(${L.s.toFixed(3)})`});
+}
+
+/* ---- food in the pot and on every thali ---- */
+function crop(el,d,[x,y,r],unit,cx){const s=unit/r; el.setAttribute('href',src(d,wide.matches));el.setAttribute('x',cx-x*s);el.setAttribute('y',cx-y*s);el.setAttribute('width',d.w*s);el.setAttribute('height',d.h*s)}
+function serve(anim){
+  const d=DISHES[dish]; crop($('potimg'),d,d.pot,84,0); crop($('srvimg'),d,d.srv,.5,.5);
+  if(anim){const l=$('lid');l.classList.remove('swap');l.getBoundingClientRect();l.classList.add('swap')}
+}
+
+/* ---- the row of packs ---- */
+const TALL={200:.68,500:.84,1000:1,15000:1.12,25000:1.12};
+let nodes=new Map();
+function packRow(pl,pr,anim){
+  const ul=$('packlist'), many=pl.packs.reduce((a,b)=>a+b.count,0), big=wide.matches, mid=innerWidth>=720;
+  const max=big?184:mid?170:96, min=big?92:mid?72:54, box=$('counter'), cs=getComputedStyle(box), inner=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+  const needW=$('amt').offsetWidth; if(big) box.style.setProperty('--need',Math.max(380,needW)+'px');
+  let avail=big?inner-310-104-Math.max(380,needW):inner-14-Math.max(mid?300:190,needW);
+  const inner0=()=>big?avail:inner;
+  const units=pl.packs.reduce((a,p)=>a+p.count*TALL[p.size]*.75,0), gaps=(many-1)*(big?8:5)+(pl.packs.length-1)*(big?14:8);
+  let h=Math.min(max,(avail-gaps)/units); const full=!big&&h<max*.86; box.classList.toggle('full',full); if(full) h=Math.min(max,(inner-gaps)/units);
+  if(h<min){const two=Math.min(big?104:max,(inner0()*1.84-gaps)/units); h=two>=min?two:0}
+  const grouped=!h, digits=p=>p.count>1?.3*(String(p.count).length+1)+.08:0;
+  if(grouped) h=Math.min(big?168:mid?130:92,(inner0()-(pl.packs.length-1)*(big?20:12)-8)/pl.packs.reduce((a,p)=>a+TALL[p.size]*.75+digits(p),0));
+  ul.style.setProperty('--g',h.toFixed(1)+'px');
+  const before=new Map([...nodes].map(([k,e])=>[k,e.getBoundingClientRect()])), next=new Map();
+  const lis=pl.packs.map(p=>{
+    const li=document.createElement('li'), row=document.createElement('div'); row.className='row'+(grouped?' many':''); li.append(row);
+    const pic=pr.img[p.size], master=p.size===pr.master;
+    for(let i=0;i<(grouped?1:p.count);i++){
+      const key=pr.name+p.size+'-'+i; let e=nodes.get(key);
+      if(!e){ if(pic){e=new Image(360,482);e.src=A+pic+'-360.webp'} else {e=document.createElement('div');e.className='blank'+(master?' master':'');e.innerHTML=fmt(p.size).replace(' ','<br>');e.setAttribute('aria-hidden','true')} }
+      if(pic) e.alt=i?'':pr.name+' '+fmt(p.size)+' pack';
+      e.style.setProperty('--h',(h*TALL[p.size]).toFixed(1)+'px'); next.set(key,e); row.append(e);
+    }
+    if(grouped && p.count>1){const t=document.createElement('span');t.className='times';t.textContent='x'+p.count;t.setAttribute('aria-hidden','true');row.append(t)}
+    li.insertAdjacentHTML('beforeend',`<p>${fmt(p.size)}${p.count>1?` x ${p.count}`:''}${pic?'':`<small>${master?'Master pack. ':''}Pack photo coming soon</small>`}</p>`);
+    return li;
+  });
+  ul.replaceChildren(...lis); nodes=next;
+  if(anim && !still.matches){let q=0; for(const [k,e] of next){const o=before.get(k), n=e.getBoundingClientRect();
+    if(o&&o.height) e.animate([{transform:`translate(${o.left-n.left}px,${o.bottom-n.bottom}px) scale(${o.height/n.height})`,transformOrigin:'0 100%'},{transform:'none',transformOrigin:'0 100%'}],{duration:380,easing:'cubic-bezier(.2,.9,.25,1)'});
+    else e.animate([{transform:'translateY(-46px)',opacity:0},{transform:'none',opacity:1}],{duration:420,delay:Math.min(400,60*q++),easing:'cubic-bezier(.3,1.35,.5,1)',fill:'backwards'})}}
+}
+
+/* ---- the amount counts to its new value ---- */
+let shown=1200, tween=0;
+function count(to,anim){
+  cancelAnimationFrame(tween); const from=shown, t0=performance.now();
+  if(!anim||still.matches||document.hidden){shown=to;$('amt').textContent=fmt(to);return}
+  const step=now=>{const t=Math.min(1,(now-t0)/380), e=1-(1-t)**3; shown=t<1?Math.round((from+(to-from)*e)/10)*10:to; $('amt').textContent=fmt(shown); if(t<1) tween=requestAnimationFrame(step)};
+  tween=requestAnimationFrame(step);
+}
+
+const field=$('log'), slide=$('slide'), num=field.parentNode, mirror=num.querySelector('span');
+let say=0, wasLog=log;
+function render(anim=true, keepField=false){
+  const d=DISHES[dish], pr=PRODUCTS[d.p], per=DRAFT_GRAMS_PER_PERSON[dish], pl=plan(per,log,pr);
+  if(!keepField) field.value=log;
+  mirror.textContent=field.value||'0'; num.dataset.len=Math.max(2,Math.min(4,mirror.textContent.length));
+  if(anim && log!==wasLog){num.style.setProperty('--from',log>wasLog?.88:1.1);num.classList.remove('pop');num.getBoundingClientRect();num.classList.add('pop')}
+  wasLog=log;
+  slide.value=Math.min(100,log); slide.setAttribute('aria-valuetext',log+' log'); slide.style.setProperty('--p',((slide.value-1)/99*100)+'%');
+  document.querySelector('.minus').disabled=log<=1;
+  seat(Math.min(100,log)); $('amt').textContent=fmt(pl.need); $('amt').classList.toggle('long',fmt(pl.need).length>7); packRow(pl,pr,anim); count(pl.need,anim);
+  $('more').hidden=log<=100; $('more').innerHTML='+'+(log-100)+'<br>aur'; $('more').classList.toggle('long',log>1099);
+  $('svg').setAttribute('aria-label',`Upar se dekha hua khana: beech mein ${d.label.toLowerCase()}, chaaron taraf ${log} log`);
+  $('what').textContent=pr.word; $('calc').textContent=`${log} ${log>1?'log':'vyakti'} x ${per} g`;
+  $('sum').innerHTML=`<b>${pr.name}.</b> Packs mein ${fmt(pl.total)}${pl.extra?`, yaani ${fmt(pl.extra)} zyada.`:'.'}`;
+  const list=pl.packs.map(p=>`- ${fmt(p.size)}${p.size===pr.master?' master pack':''} x ${p.count}`).join('\n');
+  const text=`Namaste Royal Ratan!\nDish: ${d.long}\nKitne log: ${log}\n${pr.word[0].toUpperCase()+pr.word.slice(1)} chahiye: ${fmt(pl.need)} (website ka draft hisaab)\nPacks: ${pr.name}\n${list}\nTotal: ${fmt(pl.total)}\nKya yeh mil jayega?`;
+  $('msg').textContent=text; $('wa').href=WA+encodeURIComponent(text);
+  const nudge=$('nudge'), bulk=`Namaste Royal Ratan! Bulk enquiry.\nDish: ${d.long}\nKitne log: ${log}\n${pr.name}: ${fmt(pl.need)} (draft hisaab)\n${fmt(pr.master)} master pack ke baare mein bataiye.`;
+  nudge.hidden=log<50;
+  if(log>=50) nudge.innerHTML=`<span><b>Bada function hai?</b> ${pr.word[0].toUpperCase()+pr.word.slice(1)} ka ${fmt(pr.master)} master pack bhi aata hai.</span> <a href="${WA+encodeURIComponent(bulk)}" target="_blank" rel="noopener">Bulk enquiry bhejiye</a>`;
+  clearTimeout(say); if(anim) say=setTimeout(()=>{$('live').textContent=`${d.label}, ${log} log: ${fmt(pl.need)} ${pr.word}. ${pl.packs.map(p=>`${p.count} pack ${fmt(p.size)}`).join(', ')}. Packs mein ${fmt(pl.total)}. Draft amounts.`},700);
+}
+function setLog(n,keep){n=Math.max(1,Math.min(MAX_LOG,n|0)); if(n===log&&!keep){field.value=n;mirror.textContent=n;return} log=n; render(true,keep)}
+function setDish(k){dish=k; const r=document.querySelector(`[name=dish][value=${k}]`); r.checked=true;
+  const box=$('dishes'), l=r.parentNode; box.scrollTo({left:l.offsetLeft-(box.clientWidth-l.offsetWidth)/2,behavior:still.matches?'auto':'smooth'}); serve(true); render()}
+
+field.addEventListener('focus',()=>field.select());
+field.addEventListener('input',()=>{const v=field.value.replace(/\D/g,'').slice(0,5); field.value=v; if(+v>MAX_LOG){setLog(MAX_LOG);return} if(+v>0) setLog(+v,true); else{mirror.textContent='0'}});
+field.addEventListener('blur',()=>{field.value=log;mirror.textContent=log});
+field.addEventListener('keydown',e=>{const s={ArrowUp:1,ArrowDown:-1,PageUp:10,PageDown:-10}[e.key]; if(s){e.preventDefault();setLog(log+s)} if(e.key==='Enter') field.blur()});
+slide.addEventListener('input',()=>setLog(+slide.value));
+document.querySelectorAll('.step').forEach(b=>{
+  const d=b.classList.contains('plus')?1:-1; let t=0, held=false; const stop=()=>clearTimeout(t);
+  b.addEventListener('pointerdown',e=>{if(e.button) return; held=false; let wait=420; const go=()=>{held=true;setLog(log+d);wait=Math.max(45,wait*.6);t=setTimeout(go,wait)}; t=setTimeout(go,wait)});
+  ['pointerup','pointerleave','pointercancel'].forEach(x=>b.addEventListener(x,stop));
+  b.addEventListener('contextmenu',e=>e.preventDefault());
+  b.addEventListener('click',()=>{if(held){held=false;return} setLog(log+d)});
+});
+$('dishes').addEventListener('change',e=>setDish(e.target.value));
+document.querySelectorAll('[data-dish]').forEach(b=>b.addEventListener('click',()=>{setDish(b.dataset.dish);$('tool').scrollIntoView({behavior:still.matches?'auto':'smooth'});document.querySelector('[name=dish]:checked').focus({preventScroll:true})}));
+$('copy').addEventListener('click',async()=>{let ok=true; try{await navigator.clipboard.writeText($('msg').textContent)}catch{const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r);ok=document.execCommand('copy')} $('copy').textContent=ok?'Copy ho gaya':'Upar se select karke copy kariye'; setTimeout(()=>$('copy').textContent='Message copy kariye',2500)});
+document.querySelectorAll('[data-ask]').forEach(a=>{a.href=WA+encodeURIComponent('Namaste Royal Ratan! Mujhe '+a.dataset.ask+' ke baare mein poochhna hai.');a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',a.dataset.ask.replace(/ \(.*/,'')+' ke baare mein WhatsApp par poochhiye')});
+document.querySelectorAll('[data-bulk]').forEach(a=>{a.href=WA+encodeURIComponent('Namaste Royal Ratan! Bulk enquiry.\nProduct:\nKitna chahiye:\nSheher:\nFirm ka naam:');a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('.play').forEach(b=>b.addEventListener('click',()=>{const v=document.createElement('video');v.src=A+'video/'+b.dataset.v+'.mp4';v.controls=true;v.playsInline=true;v.poster=b.previousElementSibling.src;v.setAttribute('aria-label',b.getAttribute('aria-label'));
+  document.querySelectorAll('.cook video').forEach(o=>o.pause()); b.parentNode.replaceChildren(v); v.focus(); v.play().catch(()=>{})}));
+
+/* open a shared link such as ?dish=kheer&log=40 */
+const q=new URLSearchParams(location.search); if(DISHES[q.get('dish')]) dish=q.get('dish'); if(+q.get('log')>0) log=Math.min(MAX_LOG,+q.get('log')|0);
+if(dish!=='khichdi') document.querySelector(`[name=dish][value=${dish}]`).checked=true;
+wasLog=log; serve(false); render(false);
+document.fonts?.ready.then(()=>render(false)); /* measure again once Modak has loaded */
+let lastW=innerWidth; addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;serve(false);render(false)}});
+</script>
+</body>
+</html>
